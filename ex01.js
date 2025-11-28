@@ -1,7 +1,7 @@
-let salario = 10000.00;
-console.log("O salário é: ", salario);
-let abono = 1000.00;
-console.log("O abono é: ", abono);
+const entrada = require("readline-sync");
+let salario = entrada.questionFloat("Salario: ");
+let abono = entrada.questionFloat("Abono: ");
 
-novoSalario = salario + abono;
-console.log("O novo salário é de: ", novoSalario);
+
+let novoSalario = salario + abono;
+console.log("O novo salario: ", novoSalario);
